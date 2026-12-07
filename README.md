@@ -1,0 +1,2 @@
+# IoT-Enabled-Intelligent-Battery-Management-System-for-a-4S-Li-ion-Pack
+A 4S (14.8 V nominal, 16.8 V full) lithium-ion battery management system built from discrete, widely available components and controlled by an ESP32. It measures every cell, protects the pack, limits inrush current, balances the cells with an inductor-based active balancer, and serves a live dashboard from its own Wi-Fi hotspot.
